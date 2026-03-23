@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import CustomUser, StaffManager, StaffMember
+from .models import CustomUser
 from django.contrib.auth.admin import UserAdmin
 
 @admin.register(CustomUser)
@@ -22,8 +22,3 @@ class CustomUserAdmin(UserAdmin):
     ordering = ('email',)
     readonly_fields = ["uuid", "created_on"]
 
-@admin.register(StaffMember)
-class StaffMemberAdmin(admin.ModelAdmin):
-    list_display = ('user', 'weekly_off')
-    search_fields = ('user__username', 'user__first_name', 'user__last_name', 'user__email')
-    list_filter = ('user__role',)

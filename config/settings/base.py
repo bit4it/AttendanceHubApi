@@ -40,7 +40,9 @@ INSTALLED_APPS = [
     'rest_framework',
     'apps.accounts',
     'apps.core',
-    'apps.attendance',
+    'apps.shops',
+    'apps.repairs',
+    
 ]
 
 MIDDLEWARE = [
@@ -140,8 +142,7 @@ MEDIA_ROOT = os.path.join(BASE_DIR, 'media/')
 STATIC_URL = '/static/'
 STATIC_ROOT = os.path.join(BASE_DIR, 'static_cdn/')
 STATICFILES_DIRS = [
-    BASE_DIR / "static",
-    "/var/www/static/",
+    BASE_DIR / "static"
 ]
 
 AUTH_USER_MODEL = "accounts.CustomUser"

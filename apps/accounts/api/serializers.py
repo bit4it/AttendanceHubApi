@@ -19,9 +19,3 @@ class UserSerializer(serializers.Serializer):
         except:
             return None
     
-
-class StaffMemberSerializer(serializers.Serializer):
-    user = UserSerializer()
-    employee_id = serializers.CharField()
-    weekly_off = serializers.JSONField()
- 

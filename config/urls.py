@@ -23,7 +23,9 @@ from django.conf.urls.static import static
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('api/v1/accounts/', include("apps.accounts.api.urls")),
-    path('api/v1/master/', include("apps.attendance.api.urls")),
+    path('api/v1/repairs/', include("apps.repairs.urls")),
+
+    # path('api/v1/master/', inc÷lude("apps.attendance.api.urls")),
 ]
 
 urlpatterns += static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)
