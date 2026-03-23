@@ -5,6 +5,7 @@ apps/*/__pycache__/
 apps/*/api/__pycache__/
 */__pycache__/
 .venv/
+venv/
 db.sqlite3
 media/
 static_cdn/
